@@ -80,7 +80,7 @@ python train.py   --epochs 200   --batch-size 128   --sigma 0.1   --lr 1e-3   --
 The loss function is defined as:
 
 $$
-\mathcal{L}_{MSE} = \frac{1}{B} \sum_{i=1}^{B} \frac{1}{n} \, \lVert y_i - t_i 
+\mathcal{L}_{MSE} = \frac{1}{B} \sum_{i=1}^{B}  \lVert y_i - t_i 
 \Vert_2^2 ,
 $$
 
