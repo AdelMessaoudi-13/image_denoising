@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.pkl
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+
+# Checkpoints & training artifacts
+checkpoints/
+runs/
+logs/
+*.pt
+*.pth
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+
