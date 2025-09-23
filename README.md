@@ -57,7 +57,7 @@ $$
 \hat{x} = x_{	ext{noisy}} - R_{	heta}(x_{	ext{noisy}}).
 $$
 
-Architecture illustration:  
+**Architecture illustration:**  
 ![DnCNN Architecture](assets/architecture_dncnn.png)
 
 ---
@@ -71,12 +71,13 @@ Default hyperparameters:
 - Gaussian noise: σ = 0.1  
 - learning rate: 1e-3  
 
-Training example:  
+**Training example:**  
 
 ```
 python train.py   --epochs 200   --batch-size 128   --sigma 0.1   --lr 1e-3   --save-path checkpoints/dncnn_mnist.pt
 ```
 
+The loss function is defined as:
 $$
 \mathcal{L}_{	ext{MSE}} = \frac{1}{B} \sum_{i=1}^{B} \frac{1}{n} \, \lVert y_i - t_i 
 \Vert_2^2 ,
@@ -92,7 +93,7 @@ Performance is evaluated on the test set using two metrics:
 - **MSE (Mean Squared Error)**  
 - **PSNR (Peak Signal-to-Noise Ratio)**  
 
-Example:  
+**Example:**  
 
 ```
 python eval.py   --checkpoint checkpoints/dncnn_mnist.pt   --sigma 0.1   --batch-size 256
@@ -107,13 +108,13 @@ The script `visualize.py` allows visual comparison of:
 - the noisy image,  
 - the denoised output.  
 
-Example:  
+**Example:**  
 
 ```
 python visualize.py   --checkpoint checkpoints/dncnn_mnist.pt   --sigma 0.1   --num-samples 8   --output-dir runs/vis_mnist_sigma0p1
 ```
 
-Result:  
+**Result:**  
 ![Visual examples (clean / noisy / denoised)](assets/visual_results_mnist.png) 
 
 ---
