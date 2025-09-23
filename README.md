@@ -48,13 +48,13 @@ The DnCNN architecture is composed of:
 - a **skip-connection** enabling the network to predict the noise:  
 
 $$
-\hat{v} = R_{	heta}(x_{	ext{noisy}}),
+\hat{v} = R_{\theta}(x_{noisy}),
 $$  
 
 and subtract it from the noisy image to obtain the denoised one:  
 
 $$
-\hat{x} = x_{	ext{noisy}} - R_{	heta}(x_{	ext{noisy}}).
+\hat{x} = x_{noisy} - R_{	\theta}(x_{	noisy}).
 $$
 
 **Architecture illustration:**  
@@ -68,7 +68,7 @@ Training is carried out with the **MSE loss function** and the **Adam optimizer*
 Default hyperparameters:  
 - batch size: 128  
 - epochs: 200  
-- Gaussian noise: σ = 0.1  
+- Gaussian noise: $\sigma = 0.1$  
 - learning rate: 1e-3  
 
 **Training example:**  
